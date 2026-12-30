@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 9: Monthly Calendar Generator</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+
+        .calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 50px);
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .calendar div {
+            padding: 15px;
+            background: lightgray;
+            border-radius: 5px;
+        }
+
+        .today {
+            background: lightgreen !important;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Monthly Calendar</h2>
+
+    <select id="month"></select>
+    <select id="year"></select>
+
+    <br><br>
+
+    <button id="prev">Previous Month</button>
+    <button id="next">Next Month</button>
+
+    <h3 id="heading"></h3>
+
+    <div class="calendar">
+        <div>Sun</div>
+        <div>Mon</div>
+        <div>Tue</div>
+        <div>Wed</div>
+        <div>Thu</div>
+        <div>Fri</div>
+        <div>Sat</div>
+    </div>
+
+    <script src="nine.js"></script>
+</body>
+
+</html>

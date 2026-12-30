@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 10: Subscription Expiry Tracker</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        #container {
+            width: 350px;
+            margin: auto;
+        }
+
+        .box {
+            background: lightgray;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        .expired {
+            background: lightcoral;
+        }
+
+        .warning {
+            background: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Subscription Expiry Tracker</h2>
+
+    <input type="text" id="name" placeholder="Subscription Name">
+
+    <input type="date" id="date">
+
+    <button id="add">Add Subscription</button>
+
+    <h3>My Subscriptions</h3>
+
+    <div id="container"></div>
+
+    <script src="ten.js"></script>
+</body>
+
+</html>
